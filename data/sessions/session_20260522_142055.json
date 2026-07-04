@@ -1,0 +1,19 @@
+{
+    "datetime": "2026-05-22 14:20:55",
+    "intensity": 4,
+    "description": "Расширяющее",
+    "zones": [
+        "Грудь",
+        "Шея",
+        "Голова"
+    ],
+    "result_color": "Красный",
+    "guessed_color": "Красный",
+    "match": true,
+    "tool": "brush",
+    "brush_size": 36,
+    "brush_opacity": 55,
+    "intensity_level": 36,
+    "sensation_colors": [],
+    "image_path": "image_20260522_142055.png"
+}

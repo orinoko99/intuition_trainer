@@ -1,0 +1,22 @@
+{
+    "datetime": "2026-05-16 19:31:33",
+    "intensity": 5,
+    "description": "Воздушное",
+    "zones": [
+        "Грудь",
+        "Голова",
+        "Шея"
+    ],
+    "result_color": "Красный",
+    "guessed_color": "Чёрный",
+    "match": false,
+    "tool": "brush",
+    "brush_size": 30,
+    "brush_opacity": 55,
+    "intensity_level": 26,
+    "sensation_colors": [
+        "Серый",
+        "Белый"
+    ],
+    "image_path": "image_20260516_193133.png"
+}

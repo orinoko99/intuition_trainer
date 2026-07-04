@@ -1,0 +1,1 @@
+ d:/Users/Orinoko/Desktop/intuition/.venv/Scripts/python.exe d:/Users/Orinoko/Desktop/intuition/app.py

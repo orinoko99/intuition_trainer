@@ -1,0 +1,21 @@
+{
+    "datetime": "2026-05-22 14:22:34",
+    "intensity": 5,
+    "description": "Легкое",
+    "zones": [
+        "Грудь",
+        "Живот",
+        "Голова",
+        "Шея",
+        "Правое плечо"
+    ],
+    "result_color": "Красный",
+    "guessed_color": "Красный",
+    "match": true,
+    "tool": "brush",
+    "brush_size": 36,
+    "brush_opacity": 55,
+    "intensity_level": 36,
+    "sensation_colors": [],
+    "image_path": "image_20260522_142234.png"
+}

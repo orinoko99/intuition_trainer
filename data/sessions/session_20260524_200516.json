@@ -1,0 +1,19 @@
+{
+    "datetime": "2026-05-24 20:05:16",
+    "intensity": 5,
+    "description": "Воздушное Расширяющее",
+    "zones": [
+        "Левое плечо",
+        "Грудь",
+        "Голова"
+    ],
+    "result_color": "Чёрный",
+    "guessed_color": "Красный",
+    "match": false,
+    "tool": "brush",
+    "brush_size": 36,
+    "brush_opacity": 55,
+    "intensity_level": 36,
+    "sensation_colors": [],
+    "image_path": "image_20260524_200516.png"
+}
